@@ -1,0 +1,8 @@
+{
+  "name": "Remix BrightSheet",
+  "description": "Interactive educational worksheet game with 13 activities and 130 unique levels for young children.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
